@@ -1,0 +1,2 @@
+../Core/Src/IMU_ICM_42688.c:19:6:I2C_Init_slave	32	static
+../Core/Src/IMU_ICM_42688.c:83:6:Read_Data	104	static
