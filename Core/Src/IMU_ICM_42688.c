@@ -65,13 +65,13 @@ void I2C_Init_slave(){
 
 void Read_Data (){
 
-	uint8_t who_data[10] = {0};
+	int8_t who_data[10] = {0};
 //	status = HAL_I2C_Mem_Read(&hi2c1, SLAVE_ADDRESS, WHO_AM_I, 1, who_data, 11, 100);
 //	//printf("who_data: %X \r\n", who_data[0]);
 //
 //	//	//Read the data from sensor
 
-	uint8_t buffer[12] = {0};
+	int8_t buffer[12] = {0};
 	status = HAL_I2C_Mem_Read(&hi2c1, SLAVE_ADDRESS, START_ADDRESS_DATA, 1, buffer, 14, 100);
 	status = HAL_I2C_Mem_Read(&hi2c1, SLAVE_ADDRESS, TEMP_DATA1_ADDRESS, 1, buffer, 14, 100);
 
